@@ -6,7 +6,7 @@ export const NAV_DATA = [
     items: [
       {
         title: "Dashboard",
-        url: "/dashboard",
+        url: "/",
         icon: Icons.Dashboard,
         items: [],
       },
@@ -46,6 +46,7 @@ export const NAV_DATA = [
         icon: Icons.Reports,
         items: [],
       },
+      
       
     ],
   },
